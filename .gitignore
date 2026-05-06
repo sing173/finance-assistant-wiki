@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+*.pyc
+__pycache__/
+*.pyo
+
+# Environment
+.env
+.venv/
+*.venv
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Obsidian (local config)
+.obsidian/
+
+# Memory (local, not shared)
+memory/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+*~
